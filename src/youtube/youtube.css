@@ -46,6 +46,13 @@ html.dumb-youtube ytd-compact-autoplay-renderer {
   display: none !important;
 }
 
+/* With the suggestions column gone the player grows, and the ambient-mode glow
+   around it spills past the window, so the page scrolls sideways and the video
+   ends up cut off on the left with a blank band on the right. */
+html.dumb-youtube ytd-watch-flexy #columns {
+  overflow-x: clip !important;
+}
+
 html.hide-sidebar ytd-app {
   --ytd-app-guide-width: 0px !important;
   --ytd-mini-guide-width: 0px !important;
