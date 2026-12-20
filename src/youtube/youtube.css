@@ -40,6 +40,8 @@ html.dumb-youtube #related,
 html.dumb-youtube #secondary,
 html.dumb-youtube .ytp-ce-element,
 html.dumb-youtube .ytp-endscreen-content,
+/* YouTube's newer end screen: a sideways-scrolling row of suggested videos */
+html.dumb-youtube .ytp-fullscreen-grid,
 html.dumb-youtube ytd-compact-autoplay-renderer {
   display: none !important;
 }
